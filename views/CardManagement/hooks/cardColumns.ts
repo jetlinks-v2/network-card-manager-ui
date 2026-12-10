@@ -195,7 +195,7 @@ export function getCardSearchColumns($t: Translate) {
       title: $t('Detail.index.427958-27'),
       dataIndex: 'flowError',
       key: 'flowError',
-      width: 100,
+      width: 130,
       ellipsis: true,
       search: {
         type: 'select',
@@ -211,7 +211,7 @@ export function getCardSearchColumns($t: Translate) {
       title: $t('CardManagement.index.427944-47'),
       dataIndex: 'syncCardStatus',
       key: 'syncCardStatus',
-      width: 100,
+      width: 140,
       ellipsis: true,
       search: {
         type: 'select',

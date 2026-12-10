@@ -33,7 +33,7 @@ export function getPlatformColumns($t: Translate) {
       dataIndex: 'state',
       key: 'state',
       scopedSlots: true,
-      width: '9%',
+      width: 130,
       search: {
         type: 'select',
         options: [

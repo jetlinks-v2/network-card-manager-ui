@@ -350,7 +350,7 @@ const columns = [
     title: $t('CardManagement.index.427944-2'),
     dataIndex: 'cardState',
     key: 'cardState',
-    width: 120,
+    width: 170,
     ellipsis: true,
     scopedSlots: true
   },
@@ -376,7 +376,7 @@ const columns = [
     title: $t('CardManagement.index.427944-47'),
     dataIndex: 'syncCardStatus',
     key: 'syncCardStatus',
-    width: 100,
+    width: 140,
     ellipsis: true,
     search: {
       type: 'select',
