@@ -1,13 +1,6 @@
 <template>
   <PageChrome>
-    <a-button
-      class="platform-detail__back"
-      type="text"
-      @click="menuStore.jumpPage('iot-card/Platform', { query: route.query })"
-    >
-      <template #icon><AIcon type="LeftOutlined" /></template>
-      {{ $t('Platform.detail.backToList') }}
-    </a-button>
+    <PageBack :label="$t('Platform.detail.backToList')" @back="menuStore.jumpPage('iot-card/Platform', { query: route.query })" />
   </PageChrome>
   <j-page-container>
     <FullPage :fixed="false">
@@ -150,6 +143,7 @@
 </template>
 
 <script lang="ts" setup>
+import PageBack from '@jetlinks-web-core/components/PageBack/index.vue'
 import PlatformType from '../../components/PlatformType.vue'
 import { queryById, save, update } from '../../../api/platform'
 import Doc from '../doc/index.vue'
@@ -263,17 +257,3 @@ const handleSave = async () => {
 
 getDetail()
 </script>
-
-<style scoped>
-.platform-detail__back.ant-btn {
-  height: auto;
-  padding: 0;
-  color: var(--jet-theme-text-secondary);
-}
-
-.platform-detail__back.ant-btn:hover,
-.platform-detail__back.ant-btn:focus {
-  color: var(--jet-theme-primary);
-  background: transparent;
-}
-</style>
